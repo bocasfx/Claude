@@ -1,0 +1,20 @@
+{
+  "name": "rp-marketplace",
+  "owner": {
+    "name": "bocasfx"
+  },
+  "metadata": {
+    "description": "Rodolfo's personal Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "rp",
+      "source": "./",
+      "description": "Rodolfo's personal skills and agent for development in the verily1 monorepo.",
+      "version": "0.1.0",
+      "author": {
+        "name": "bocasfx"
+      }
+    }
+  ]
+}
