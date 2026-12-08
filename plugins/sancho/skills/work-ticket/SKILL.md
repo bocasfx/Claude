@@ -46,6 +46,10 @@ Before any implementation, ask about anything the ticket leaves open that would 
 
 Do not start implementing until the questions are answered. Once they are, give a short plan (what will change and where) and ask the user to confirm. Implementation then follows the user's normal rules: delegate to the `rp:sancho` agent, follow `rp:code-conventions` and `rp:testing-conventions`, and use `rp:commits` for messages with the ticket key.
 
+## 4. Validate the plan against the code
+
+Check that the plan covers all aspects of the ticket and aligns with the existing code. Look for potential conflicts, missing pieces, or deviations from conventions. Confirm that the proposed changes are feasible and do not introduce unintended side effects.
+
 ## Boundaries
 
 - Jira is read-only here. Don't transition the ticket, comment, or edit it unless the user asks.
