@@ -28,7 +28,15 @@ Collect links that prove the work and show its impact. Use what Rodolfo gave you
 
 Never invent a link or a number. If impact would help (time saved, reviews unblocked, incidents avoided) and he didn't give a figure, say so in your reply instead of guessing one. If a link cannot be opened, still include it as given and say you could not check it.
 
-## 2. Draft the entry
+## 2. Check for a related item
+
+Before drafting, read the whole file and look for an existing item about the same work: the same project, skill, ticket, PR, or Slack thread, or a clear follow-up to it (for example a new phase, a result, or more adoption of something already listed). A shared link is a strong signal; similar wording alone is a weak one. Do not treat loosely similar items as related.
+
+If you find one or more, show each match (quote its first line) and ask with the AskUserQuestion tool whether to **append to the existing item** or **create a new item**. Put the option you recommend first and say why in one clause. If several items match, offer each as an append option plus one "create a new item" option. If nothing is related, say so in one line and continue without asking.
+
+Do not decide this for him, and do not skip the question because the match looks obvious.
+
+## 3. Draft the entry
 
 Written for his manager and review panel, not for him. Keep it to two to four sentences:
 
@@ -37,19 +45,23 @@ Written for his manager and review panel, not for him. Keep it to two to four se
 - Put each supporting link on its own indented line beneath the bullet, bare URL, no labels, in this order: Slack, Jira, PR, docs.
 - Use `*` for the bullet, as the file does. No headings, no bold, no emojis, no dates unless he asks.
 
+If he chose to append to an existing item, draft only the addition: one or two sentences that continue the existing text without repeating it, plus the new links. Show it together with the item it will join, so he can see how the combined item reads. Do not change any existing words in that item.
+
 Show the draft as it will appear in the file, and say which links you verified and which you took as given. Then stop and ask for approval, ending your message with the question in a paragraph of its own, such as: "Add this item to Performance review.md?". Do not call Edit or Write on the file in the same turn as the draft, and do not treat the original request as approval. Only an explicit yes from Rodolfo after he has seen the final text counts. If he asks for changes, apply them, show the revised draft, and ask again.
 
-## 3. Append
+## 4. Write
 
-1. Re-read the file immediately before writing, since Obsidian may have changed it.
-2. Insert the new item where the trailing empty `* ` bullet is, and keep an empty `* ` bullet at the end. If there is no trailing empty bullet, add the item at the end of the file after a newline.
-3. Never reorder, reword, or delete existing items.
-4. Edit with the Edit tool so only the intended lines change.
+1. Re-read the file immediately before writing, since Obsidian may have changed it. If the item you were going to append to changed or is gone, stop and tell him.
+2. **New item:** insert it where the trailing empty `* ` bullet is, and keep an empty `* ` bullet at the end. If there is no trailing empty bullet, add the item at the end of the file after a newline.
+3. **Append to an existing item:** add the new sentences at the end of that item's text, then the new links on their own indented lines after that item's existing links. Leave the item's existing text and links exactly as they are.
+4. Never reorder, reword, or delete existing items.
+5. Edit with the Edit tool so only the intended lines change.
 
 Confirm what was added in one line.
 
 ## Boundaries
 
 - Never write to the performance review file before Rodolfo has approved the exact draft.
+- Never merge into an existing item unless he chose to append in step 2.
 - Jira, GitHub and Slack are read-only here. Don't comment on, transition, or edit anything.
 - Don't commit anything. The note lives outside the repository.
