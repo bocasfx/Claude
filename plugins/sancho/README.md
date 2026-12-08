@@ -27,6 +27,7 @@ that `code-conventions` and `testing-conventions` defer to.
 | `review` | Reviews others' PRs; drafts comments, never posts |
 | `triple-review` | Reviews a PR with three independent reviewer agents and merges their findings into one verdict weighted by agreement; never posts |
 | `team-pr-queue` | Lists the single highest-priority PR waiting on each of five fixed phaf-eng members; read-only |
+| `performance-review` | Adds an accomplishment, with links to Slack, Jira, PRs and docs, to Rodolfo's Obsidian performance review note after approval |
 | `write-doc` | Drafts a Spike doc or TDD from a topic or Jira ticket, then creates it as a Google Doc after approval |
 | `sancho` (agent) | Delegate coding agent: no git, no PR interaction, reports back |
 
