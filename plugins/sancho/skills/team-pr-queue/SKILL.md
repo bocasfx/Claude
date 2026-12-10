@@ -55,7 +55,7 @@ Failure handling: if a search returns exactly 100 results, say it may be truncat
 
 ## Output
 
-Print the whole list as raw markdown source inside one fenced code block, so the user can copy the text exactly and paste it into Slack, which interprets the markdown (bold names, linked PR numbers) when its "Format messages with markdown" setting is on. Inside the block, use only the syntax shown below. No tables, no emojis, no `#` headings (Slack mangles them on paste), and no bold except the member names and the phaf-eng heading. No leading `@` on handles (a bare `@name` could notify the wrong person).
+Print the whole list as raw markdown source inside one fenced code block, so the user can copy the text exactly and paste it into Slack, which interprets the markdown (bold names, linked PR numbers) when its "Format messages with markdown" setting is on. Inside the block, use only the syntax shown below. No tables, no emojis, and no bold except the member names and the phaf-eng heading.
 
 Every PR is one line in exactly this format:
 
@@ -67,18 +67,18 @@ Every PR is one line in exactly this format:
 - `<message>`: the PR title followed by the reason in parentheses: `(review requested)` or `(changes requested on own PR)`, e.g. `Fix token refresh (review requested)`. If the title contains markdown characters (backticks, `[`, `]`, `*`, `_`), leave them as they are.
 - `<time_since>`: time since last activity, in whole days (`4d`), or hours (`26h`) when under 2 days.
 
-Group by member, with a bold line `**<member_github_handle>**` (e.g. `**ArmanNVerily**`) above that member's PRs, oldest activity first. Do not print a "Nothing waiting" line or mention members with no PRs. Then the phaf-eng section (omit it if empty), headed `**phaf-eng**` in the same style as the member names. It lists PRs requested from the team with no individual assigned.
+Group by member, with a bold line `**<member_github_handle> (<slack_handle>)**` (e.g. `**ArmanNVerily (@Arman Naeimian)**`) above that member's PRs, oldest activity first. Do not print a "Nothing waiting" line or mention members with no PRs. Then the phaf-eng section (omit it if empty), headed `**phaf-eng (@here)**` in the same style as the member names. It lists PRs requested from the team with no individual assigned.
 
 ```
-phaf-eng PR queue (no activity in 24h+)
+# PR queue
 
-**ArmanNVerily**
+**ArmanNVerily (@Arman Naeimian)**
 * [#1234](https://github.com/verily-src/verily1/pull/1234) - Fix token refresh (review requested) - 3d
 
-**S-GHub**
+**S-GHub (@Sanchit Gogia)**
 * [#1198](https://github.com/verily-src/verily1/pull/1198) - Add retry to uploader (changes requested on own PR) - 2d
 
-**phaf-eng**
+**phaf-eng (@here)**
 * [#1260](https://github.com/verily-src/verily1/pull/1260) - Update CI image (review requested) - 2d
 ```
 
