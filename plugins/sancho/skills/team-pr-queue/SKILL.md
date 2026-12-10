@@ -9,9 +9,11 @@ List every open PR in `verily-src/verily1` that needs attention from one of the 
 
 ## Members
 
-ArmanNVerily, ypchang-verily, K3vin-Weng, rodolfo-verily, S-GHub
+ArmanNVerily (@Arman Naeimian), ypchang-verily (@Anson Chang), K3vin-Weng (@Kevin Weng), rodolfo-verily (@Rodolfo Palacios), S-GHub (@Sanchit Gogia)
 
 The list is fixed; edit it here to add or remove people. Nobody else may appear in the output.
+
+Each member's name must be followed by their Slack handle in parentheses.
 
 Everything is read-only. Never comment, approve, check out branches, or post anywhere.
 
